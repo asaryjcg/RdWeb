@@ -360,6 +360,9 @@ const GALERIA = [
   FOTOS + "galeria-5.jpg",
   FOTOS + "galeria-6.jpg",
   FOTOS + "galeria-7.jpg",
+  FOTOS + "galeria-santo-domingo.webp",
+  FOTOS + "galeria-casetas-playa.webp",
+  FOTOS + "galeria-mirador-costa.webp",
 ];
 
 const FOTO_PORTADA = FOTOS + "portada.jpg";
